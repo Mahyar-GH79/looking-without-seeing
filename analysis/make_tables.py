@@ -267,6 +267,7 @@ SMALL = ["Qwen2.5-VL-3B", "Qwen2.5-VL-7B", "InternVL3-2B", "InternVL3-8B",
          "Idefics2-8B", "LLaVA-OneVision-7B", "Gemma3-4B", "Gemma3-12B"]
 lines += [group(r"Small models (2B--12B)")] + [ROWS[nm] for nm in SMALL]
 lines += [r"\midrule", POOLED]
+lines += [r"\addlinespace[4pt]\midrule\addlinespace[5pt]"]          # rule closing the small-model group
 lines += [group(r"Large models (14B--32B)")] + [ROWS[nm] for nm in LARGE.values() if nm in ROWS]
 lines += [r"\bottomrule", r"\end{tabular*}"]
 w("main_tab1_accuracy.tex", "\n".join(lines))
