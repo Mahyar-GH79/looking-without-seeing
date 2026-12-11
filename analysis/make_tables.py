@@ -260,14 +260,14 @@ for cm, name in LARGE.items():
     ROWS[name] = f"{name} & " + " & ".join(cells) + r" \\"
 # two labelled groups: the eight small models and their pooled row, then the two large models
 def group(label):
-    """full-width navy band with a white bold label (colortbl)"""
-    return (r"\rowcolor{lwsnavy}\multicolumn{%d}{@{}l@{}}{\hspace{3pt}\textcolor{white}{%s}} \\"
+    """group label spanning the table: bold navy text"""
+    return (r"\multicolumn{%d}{@{}l}{\textcolor{lwsnavy}{\textbf{%s}}} \\"
             % (1 + 3 * len(DATASETS), label))
 SMALL = ["Qwen2.5-VL-3B", "Qwen2.5-VL-7B", "InternVL3-2B", "InternVL3-8B",
          "Idefics2-8B", "LLaVA-OneVision-7B", "Gemma3-4B", "Gemma3-12B"]
-lines += [group(r"\textbf{Small models} (2B--12B)")] + [ROWS[nm] for nm in SMALL]
+lines += [group(r"Small models (2B--12B)")] + [ROWS[nm] for nm in SMALL]
 lines += [r"\midrule", POOLED]
-lines += [group(r"\textbf{Large models} (14B--32B)")] + [ROWS[nm] for nm in LARGE.values() if nm in ROWS]
+lines += [group(r"Large models (14B--32B)")] + [ROWS[nm] for nm in LARGE.values() if nm in ROWS]
 lines += [r"\bottomrule", r"\end{tabular*}"]
 w("main_tab1_accuracy.tex", "\n".join(lines))
 print("larger models:", json.dumps(LARGE_STATS, indent=1))
