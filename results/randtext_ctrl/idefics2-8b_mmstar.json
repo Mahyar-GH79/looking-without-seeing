@@ -1,0 +1,16 @@
+{
+  "model": "idefics2-8b",
+  "dataset": "mmstar",
+  "calibrate": false,
+  "gen_ko_ref": {
+    "flip_rate": 0.23873570948217887,
+    "dir": 0.016901408450704224
+  },
+  "rand@0.25": {
+    "n": 1491,
+    "flip_rate": 0.33601609657947684,
+    "dir": 0.1217564870259481,
+    "brk": 190,
+    "fix": 129
+  }
+}

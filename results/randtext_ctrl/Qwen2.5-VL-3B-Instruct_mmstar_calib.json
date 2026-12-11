@@ -1,0 +1,38 @@
+{
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "dataset": "mmstar",
+  "calibrate": true,
+  "base_determinism": "20/20",
+  "gen_ko_ref": {
+    "flip_rate": 0.48484848484848486,
+    "dir": 0.14583333333333334
+  },
+  "rand@0.1": {
+    "n": 100,
+    "flip_rate": 0.4,
+    "dir": 0.025,
+    "brk": 15,
+    "fix": 14
+  },
+  "rand@0.25": {
+    "n": 100,
+    "flip_rate": 0.51,
+    "dir": 0.27450980392156865,
+    "brk": 25,
+    "fix": 11
+  },
+  "rand@0.5": {
+    "n": 100,
+    "flip_rate": 0.62,
+    "dir": 0.1935483870967742,
+    "brk": 29,
+    "fix": 17
+  },
+  "rand@0.75": {
+    "n": 100,
+    "flip_rate": 0.74,
+    "dir": 0.22972972972972974,
+    "brk": 32,
+    "fix": 15
+  }
+}

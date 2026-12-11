@@ -1,0 +1,43 @@
+{
+  "model": "idefics2-8b",
+  "dataset": "mmstar",
+  "n": 500,
+  "sighted": 0.438,
+  "blind": 0.178,
+  "acc": {
+    "sighted": 0.438,
+    "blind": 0.178,
+    "corrupt@L25_image": 0.44,
+    "corrupt@L25_text_all": 0.216,
+    "corrupt@L25_text_last16": 0.444,
+    "corrupt@L25_text_first16": 0.394,
+    "corrupt@L25_text_rand16": 0.414,
+    "corrupt@L50_image": 0.438,
+    "corrupt@L50_text_all": 0.312,
+    "corrupt@L50_text_last16": 0.44,
+    "corrupt@L50_text_first16": 0.412,
+    "corrupt@L50_text_rand16": 0.4,
+    "corrupt@L75_image": 0.438,
+    "corrupt@L75_text_all": 0.412,
+    "corrupt@L75_text_last16": 0.434,
+    "corrupt@L75_text_first16": 0.452,
+    "corrupt@L75_text_rand16": 0.466
+  },
+  "destruction": {
+    "corrupt@L25_image": -0.0077,
+    "corrupt@L50_image": 0.0,
+    "corrupt@L75_image": 0.0,
+    "corrupt@L25_text_all": 0.8538,
+    "corrupt@L50_text_all": 0.4846,
+    "corrupt@L75_text_all": 0.1,
+    "corrupt@L25_text_last16": -0.0231,
+    "corrupt@L50_text_last16": -0.0077,
+    "corrupt@L75_text_last16": 0.0154,
+    "corrupt@L25_text_first16": 0.1692,
+    "corrupt@L50_text_first16": 0.1,
+    "corrupt@L75_text_first16": -0.0538,
+    "corrupt@L25_text_rand16": 0.0923,
+    "corrupt@L50_text_rand16": 0.1462,
+    "corrupt@L75_text_rand16": -0.1077
+  }
+}

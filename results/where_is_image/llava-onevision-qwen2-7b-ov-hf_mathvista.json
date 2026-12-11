@@ -1,0 +1,43 @@
+{
+  "model": "llava-onevision-qwen2-7b-ov-hf",
+  "dataset": "mathvista",
+  "n": 500,
+  "sighted": 0.626,
+  "blind": 0.472,
+  "acc": {
+    "sighted": 0.626,
+    "blind": 0.472,
+    "corrupt@L25_image": 0.626,
+    "corrupt@L25_text_all": 0.584,
+    "corrupt@L25_text_last16": 0.59,
+    "corrupt@L25_text_first16": 0.556,
+    "corrupt@L25_text_rand16": 0.598,
+    "corrupt@L50_image": 0.626,
+    "corrupt@L50_text_all": 0.538,
+    "corrupt@L50_text_last16": 0.566,
+    "corrupt@L50_text_first16": 0.558,
+    "corrupt@L50_text_rand16": 0.54,
+    "corrupt@L75_image": 0.626,
+    "corrupt@L75_text_all": 0.546,
+    "corrupt@L75_text_last16": 0.574,
+    "corrupt@L75_text_first16": 0.558,
+    "corrupt@L75_text_rand16": 0.58
+  },
+  "destruction": {
+    "corrupt@L25_image": 0.0,
+    "corrupt@L50_image": 0.0,
+    "corrupt@L75_image": 0.0,
+    "corrupt@L25_text_all": 0.2727,
+    "corrupt@L50_text_all": 0.5714,
+    "corrupt@L75_text_all": 0.5195,
+    "corrupt@L25_text_last16": 0.2338,
+    "corrupt@L50_text_last16": 0.3896,
+    "corrupt@L75_text_last16": 0.3377,
+    "corrupt@L25_text_first16": 0.4545,
+    "corrupt@L50_text_first16": 0.4416,
+    "corrupt@L75_text_first16": 0.4416,
+    "corrupt@L25_text_rand16": 0.1818,
+    "corrupt@L50_text_rand16": 0.5584,
+    "corrupt@L75_text_rand16": 0.2987
+  }
+}

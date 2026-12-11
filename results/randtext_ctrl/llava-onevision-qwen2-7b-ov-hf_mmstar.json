@@ -1,0 +1,16 @@
+{
+  "model": "llava-onevision-qwen2-7b-ov-hf",
+  "dataset": "mmstar",
+  "calibrate": false,
+  "gen_ko_ref": {
+    "flip_rate": 0.3411214953271028,
+    "dir": 0.046966731898238745
+  },
+  "rand@0.25": {
+    "n": 1499,
+    "flip_rate": 0.34222815210140095,
+    "dir": 0.015594541910331383,
+    "brk": 183,
+    "fix": 175
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "InternVL3-2B-hf": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 81.14,
+      "BLEU-2": 65.41,
+      "BLEU-3": 50.71,
+      "BLEU-4": 38.48,
+      "ROUGE-L": 59.13,
+      "CIDEr": 1.46,
+      "len": 10.0,
+      "blind_ack": 0.0,
+      "CHAIR_s": 8.22,
+      "CHAIR_i": 5.95
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 51.5,
+      "BLEU-2": 30.25,
+      "BLEU-3": 15.9,
+      "BLEU-4": 8.9,
+      "ROUGE-L": 36.73,
+      "CIDEr": 0.15,
+      "len": 9.7,
+      "blind_ack": 0.0,
+      "CHAIR_s": 70.2,
+      "CHAIR_i": 61.78
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 43.12,
+      "BLEU-2": 17.46,
+      "BLEU-3": 6.03,
+      "BLEU-4": 2.77,
+      "ROUGE-L": 31.38,
+      "CIDEr": 0.03,
+      "len": 9.1,
+      "blind_ack": 0.0,
+      "CHAIR_s": 90.22,
+      "CHAIR_i": 72.14
+    }
+  },
+  "InternVL3-8B-hf": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 81.23,
+      "BLEU-2": 65.41,
+      "BLEU-3": 50.49,
+      "BLEU-4": 38.28,
+      "ROUGE-L": 59.55,
+      "CIDEr": 1.46,
+      "len": 9.8,
+      "blind_ack": 0.0,
+      "CHAIR_s": 8.2,
+      "CHAIR_i": 5.83
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 71.98,
+      "BLEU-2": 54.1,
+      "BLEU-3": 38.82,
+      "BLEU-4": 27.51,
+      "ROUGE-L": 51.81,
+      "CIDEr": 0.99,
+      "len": 9.5,
+      "blind_ack": 0.0,
+      "CHAIR_s": 13.5,
+      "CHAIR_i": 11.32
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 48.63,
+      "BLEU-2": 26.32,
+      "BLEU-3": 11.72,
+      "BLEU-4": 5.33,
+      "ROUGE-L": 34.56,
+      "CIDEr": 0.08,
+      "len": 9.9,
+      "blind_ack": 0.0,
+      "CHAIR_s": 99.66,
+      "CHAIR_i": 79.33
+    }
+  },
+  "Qwen2.5-VL-3B-Instruct": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 71.67,
+      "BLEU-2": 54.29,
+      "BLEU-3": 39.73,
+      "BLEU-4": 28.49,
+      "ROUGE-L": 52.91,
+      "CIDEr": 1.21,
+      "len": 12.0,
+      "blind_ack": 0.0,
+      "CHAIR_s": 10.08,
+      "CHAIR_i": 7.39
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 48.91,
+      "BLEU-2": 29.66,
+      "BLEU-3": 17.48,
+      "BLEU-4": 10.61,
+      "ROUGE-L": 37.35,
+      "CIDEr": 0.3,
+      "len": 14.3,
+      "blind_ack": 0.0,
+      "CHAIR_s": 44.68,
+      "CHAIR_i": 40.45
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 38.19,
+      "BLEU-2": 19.14,
+      "BLEU-3": 7.48,
+      "BLEU-4": 3.16,
+      "ROUGE-L": 28.01,
+      "CIDEr": 0.05,
+      "len": 18.5,
+      "blind_ack": 0.0,
+      "CHAIR_s": 96.76,
+      "CHAIR_i": 72.44
+    }
+  },
+  "Qwen2.5-VL-7B-Instruct": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 45.92,
+      "BLEU-2": 28.23,
+      "BLEU-3": 17.11,
+      "BLEU-4": 10.19,
+      "ROUGE-L": 37.04,
+      "CIDEr": 0.58,
+      "len": 18.1,
+      "blind_ack": 0.0,
+      "CHAIR_s": 7.78,
+      "CHAIR_i": 7.02
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 33.89,
+      "BLEU-2": 16.73,
+      "BLEU-3": 8.16,
+      "BLEU-4": 3.99,
+      "ROUGE-L": 28.26,
+      "CIDEr": 0.2,
+      "len": 17.1,
+      "blind_ack": 0.0,
+      "CHAIR_s": 12.28,
+      "CHAIR_i": 18.74
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 23.65,
+      "BLEU-2": 9.9,
+      "BLEU-3": 3.63,
+      "BLEU-4": 1.95,
+      "ROUGE-L": 19.71,
+      "CIDEr": 0.02,
+      "len": 15.1,
+      "blind_ack": 0.0,
+      "CHAIR_s": 23.12,
+      "CHAIR_i": 43.62
+    }
+  },
+  "idefics2-8b": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 59.99,
+      "BLEU-2": 42.12,
+      "BLEU-3": 28.48,
+      "BLEU-4": 18.94,
+      "ROUGE-L": 44.73,
+      "CIDEr": 0.88,
+      "len": 12.4,
+      "blind_ack": 0.0,
+      "CHAIR_s": 9.86,
+      "CHAIR_i": 7.72
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 53.37,
+      "BLEU-2": 34.33,
+      "BLEU-3": 21.16,
+      "BLEU-4": 12.98,
+      "ROUGE-L": 39.2,
+      "CIDEr": 0.62,
+      "len": 12.2,
+      "blind_ack": 0.0,
+      "CHAIR_s": 12.56,
+      "CHAIR_i": 11.38
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 15.11,
+      "BLEU-2": 3.05,
+      "BLEU-3": 0.33,
+      "BLEU-4": 0.07,
+      "ROUGE-L": 15.25,
+      "CIDEr": 0.01,
+      "len": 38.3,
+      "blind_ack": 0.0,
+      "CHAIR_s": 0.34,
+      "CHAIR_i": 25.37
+    }
+  },
+  "llava-onevision-qwen2-7b-ov-hf": {
+    "base": {
+      "n": 5000,
+      "BLEU-1": 79.73,
+      "BLEU-2": 64.23,
+      "BLEU-3": 50.08,
+      "BLEU-4": 38.49,
+      "ROUGE-L": 58.92,
+      "CIDEr": 1.43,
+      "len": 9.8,
+      "blind_ack": 0.0,
+      "CHAIR_s": 8.82,
+      "CHAIR_i": 6.28
+    },
+    "gen_ko": {
+      "n": 5000,
+      "BLEU-1": 58.76,
+      "BLEU-2": 39.58,
+      "BLEU-3": 25.55,
+      "BLEU-4": 16.84,
+      "ROUGE-L": 43.47,
+      "CIDEr": 0.46,
+      "len": 9.1,
+      "blind_ack": 0.0,
+      "CHAIR_s": 58.06,
+      "CHAIR_i": 47.18
+    },
+    "prompt_ko": {
+      "n": 5000,
+      "BLEU-1": 22.73,
+      "BLEU-2": 10.66,
+      "BLEU-3": 0.89,
+      "BLEU-4": 0.0,
+      "ROUGE-L": 18.07,
+      "CIDEr": 0.0,
+      "len": 7.9,
+      "blind_ack": 0.0,
+      "CHAIR_s": 0.0,
+      "CHAIR_i": 0.0
+    }
+  }
+}

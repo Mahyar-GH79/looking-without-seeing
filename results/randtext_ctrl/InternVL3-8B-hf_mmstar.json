@@ -1,0 +1,16 @@
+{
+  "model": "InternVL3-8B-hf",
+  "dataset": "mmstar",
+  "calibrate": false,
+  "gen_ko_ref": {
+    "flip_rate": 0.23133333333333334,
+    "dir": 0.02881844380403458
+  },
+  "rand@0.25": {
+    "n": 1500,
+    "flip_rate": 0.2886666666666667,
+    "dir": 0.06928406466512702,
+    "brk": 178,
+    "fix": 148
+  }
+}

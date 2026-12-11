@@ -1,0 +1,212 @@
+{
+  "InternVL3-2B-hf": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 78.36,
+      "BLEU-2": 60.7,
+      "BLEU-3": 45.06,
+      "BLEU-4": 32.8,
+      "ROUGE-L": 52.88,
+      "CIDEr": 1.11,
+      "len": 10.2,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 58.09,
+      "BLEU-2": 35.97,
+      "BLEU-3": 20.87,
+      "BLEU-4": 12.14,
+      "ROUGE-L": 37.96,
+      "CIDEr": 0.19,
+      "len": 10.1,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 42.48,
+      "BLEU-2": 15.15,
+      "BLEU-3": 4.36,
+      "BLEU-4": 1.61,
+      "ROUGE-L": 27.76,
+      "CIDEr": 0.02,
+      "len": 9.1,
+      "blind_ack": 0.0
+    }
+  },
+  "InternVL3-8B-hf": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 80.06,
+      "BLEU-2": 62.48,
+      "BLEU-3": 46.48,
+      "BLEU-4": 34.06,
+      "ROUGE-L": 53.91,
+      "CIDEr": 1.15,
+      "len": 10.0,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 67.86,
+      "BLEU-2": 49.11,
+      "BLEU-3": 33.7,
+      "BLEU-4": 22.6,
+      "ROUGE-L": 45.52,
+      "CIDEr": 0.64,
+      "len": 9.5,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 50.28,
+      "BLEU-2": 27.3,
+      "BLEU-3": 12.16,
+      "BLEU-4": 5.57,
+      "ROUGE-L": 32.0,
+      "CIDEr": 0.09,
+      "len": 9.9,
+      "blind_ack": 0.0
+    }
+  },
+  "Qwen2.5-VL-3B-Instruct": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 71.8,
+      "BLEU-2": 54.36,
+      "BLEU-3": 40.2,
+      "BLEU-4": 29.42,
+      "ROUGE-L": 50.07,
+      "CIDEr": 1.05,
+      "len": 12.6,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 47.13,
+      "BLEU-2": 27.42,
+      "BLEU-3": 15.7,
+      "BLEU-4": 9.24,
+      "ROUGE-L": 33.63,
+      "CIDEr": 0.16,
+      "len": 15.6,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 39.11,
+      "BLEU-2": 19.15,
+      "BLEU-3": 6.93,
+      "BLEU-4": 3.09,
+      "ROUGE-L": 26.59,
+      "CIDEr": 0.05,
+      "len": 16.9,
+      "blind_ack": 0.0
+    }
+  },
+  "Qwen2.5-VL-7B-Instruct": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 47.63,
+      "BLEU-2": 29.18,
+      "BLEU-3": 18.11,
+      "BLEU-4": 11.22,
+      "ROUGE-L": 34.84,
+      "CIDEr": 0.55,
+      "len": 17.0,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 34.05,
+      "BLEU-2": 15.43,
+      "BLEU-3": 7.32,
+      "BLEU-4": 3.56,
+      "ROUGE-L": 25.6,
+      "CIDEr": 0.17,
+      "len": 16.2,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 21.86,
+      "BLEU-2": 4.34,
+      "BLEU-3": 0.79,
+      "BLEU-4": 0.26,
+      "ROUGE-L": 14.26,
+      "CIDEr": 0.01,
+      "len": 13.5,
+      "blind_ack": 0.0
+    }
+  },
+  "idefics2-8b": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 59.98,
+      "BLEU-2": 41.14,
+      "BLEU-3": 27.52,
+      "BLEU-4": 18.55,
+      "ROUGE-L": 41.91,
+      "CIDEr": 0.76,
+      "len": 13.6,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 52.46,
+      "BLEU-2": 32.62,
+      "BLEU-3": 19.36,
+      "BLEU-4": 11.51,
+      "ROUGE-L": 35.78,
+      "CIDEr": 0.49,
+      "len": 13.5,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 16.11,
+      "BLEU-2": 3.01,
+      "BLEU-3": 0.53,
+      "BLEU-4": 0.19,
+      "ROUGE-L": 15.16,
+      "CIDEr": 0.01,
+      "len": 37.9,
+      "blind_ack": 0.0
+    }
+  },
+  "llava-onevision-qwen2-7b-ov-hf": {
+    "base": {
+      "n": 1000,
+      "BLEU-1": 76.76,
+      "BLEU-2": 58.46,
+      "BLEU-3": 42.89,
+      "BLEU-4": 31.19,
+      "ROUGE-L": 51.47,
+      "CIDEr": 1.06,
+      "len": 9.8,
+      "blind_ack": 0.0
+    },
+    "gen_ko": {
+      "n": 1000,
+      "BLEU-1": 56.6,
+      "BLEU-2": 36.18,
+      "BLEU-3": 20.66,
+      "BLEU-4": 11.81,
+      "ROUGE-L": 37.91,
+      "CIDEr": 0.22,
+      "len": 9.2,
+      "blind_ack": 0.0
+    },
+    "prompt_ko": {
+      "n": 1000,
+      "BLEU-1": 23.03,
+      "BLEU-2": 12.22,
+      "BLEU-3": 1.33,
+      "BLEU-4": 0.0,
+      "ROUGE-L": 17.55,
+      "CIDEr": 0.0,
+      "len": 7.9,
+      "blind_ack": 0.0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "dataset": "mmstar",
+  "calibrate": false,
+  "gen_ko_ref": {
+    "flip_rate": 0.45047489823609227,
+    "dir": 0.11897590361445783
+  },
+  "rand@0.25": {
+    "n": 1490,
+    "flip_rate": 0.45503355704697984,
+    "dir": 0.12094395280235988,
+    "brk": 275,
+    "fix": 193
+  }
+}

@@ -1,0 +1,25 @@
+# generated tables, figures, logs
+outputs/
+
+# full experiment outputs (generated texts); only compact summaries are tracked
+results_full/
+results/format_factorial/
+results/format_factorial_caplong/
+*.bak*
+
+# datasets and model caches
+data/*
+!data/download_data.py
+.cache/
+hf_cache/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store

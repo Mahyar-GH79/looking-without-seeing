@@ -1,0 +1,114 @@
+{
+  "model": "llava-onevision-qwen2-7b-ov-hf",
+  "dataset": "mmstar",
+  "n": 300,
+  "n_layers": 28,
+  "sighted": 0.5,
+  "blind": 0.3833,
+  "profile": [
+    {
+      "layer": 0,
+      "depth_pct": 0.0,
+      "text_all_acc": 0.5133,
+      "image_acc": 0.5,
+      "text_all_destruction": -11.43,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 2,
+      "depth_pct": 7.4,
+      "text_all_acc": 0.53,
+      "image_acc": 0.5,
+      "text_all_destruction": -25.71,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 4,
+      "depth_pct": 14.8,
+      "text_all_acc": 0.4967,
+      "image_acc": 0.5,
+      "text_all_destruction": 2.86,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 7,
+      "depth_pct": 25.9,
+      "text_all_acc": 0.54,
+      "image_acc": 0.5,
+      "text_all_destruction": -34.29,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 9,
+      "depth_pct": 33.3,
+      "text_all_acc": 0.4933,
+      "image_acc": 0.5,
+      "text_all_destruction": 5.71,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 11,
+      "depth_pct": 40.7,
+      "text_all_acc": 0.4867,
+      "image_acc": 0.5,
+      "text_all_destruction": 11.43,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 14,
+      "depth_pct": 51.9,
+      "text_all_acc": 0.44,
+      "image_acc": 0.5,
+      "text_all_destruction": 51.43,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 16,
+      "depth_pct": 59.3,
+      "text_all_acc": 0.4,
+      "image_acc": 0.5,
+      "text_all_destruction": 85.71,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 18,
+      "depth_pct": 66.7,
+      "text_all_acc": 0.38,
+      "image_acc": 0.5,
+      "text_all_destruction": 102.86,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 20,
+      "depth_pct": 74.1,
+      "text_all_acc": 0.4933,
+      "image_acc": 0.5,
+      "text_all_destruction": 5.71,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 22,
+      "depth_pct": 81.5,
+      "text_all_acc": 0.4367,
+      "image_acc": 0.5,
+      "text_all_destruction": 54.29,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 25,
+      "depth_pct": 92.6,
+      "text_all_acc": 0.49,
+      "image_acc": 0.5,
+      "text_all_destruction": 8.57,
+      "image_destruction": 0.0
+    },
+    {
+      "layer": 27,
+      "depth_pct": 100.0,
+      "text_all_acc": 0.5,
+      "image_acc": 0.5,
+      "text_all_destruction": 0.0,
+      "image_destruction": 0.0
+    }
+  ]
+}

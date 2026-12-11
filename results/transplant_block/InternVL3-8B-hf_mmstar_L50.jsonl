@@ -1,0 +1,300 @@
+{"index":"mmstar-804","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-1000","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1000","gt":"A","category":"math","base":"D","donor_index":"mmstar-939","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-939","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-859","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-859","gt":"D","category":"logical reasoning","base":"C","donor_index":"mmstar-209","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-209","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-44","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-44","gt":"D","category":"coarse perception","base":"D","donor_index":"mmstar-1364","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1364","gt":"D","category":"science & technology","base":"B","donor_index":"mmstar-674","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"B","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-674","gt":"B","category":"instance reasoning","base":"C","donor_index":"mmstar-1242","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1242","gt":"D","category":"math","base":"D","donor_index":"mmstar-212","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-212","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-118","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-118","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-279","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-279","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-890","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-890","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-724","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-724","gt":"D","category":"instance reasoning","base":"D","donor_index":"mmstar-774","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-774","gt":"B","category":"logical reasoning","base":"A","donor_index":"mmstar-907","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-907","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-899","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-899","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-284","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-284","gt":"A","category":"fine-grained perception","base":"B","donor_index":"mmstar-1219","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":null,"tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1219","gt":"B","category":"math","base":"B","donor_index":"mmstar-1498","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1498","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-1146","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"A","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1146","gt":"A","category":"math","base":"A","donor_index":"mmstar-1179","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1179","gt":"C","category":"math","base":"C","donor_index":"mmstar-807","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-807","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-673","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-673","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-524","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"C","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-524","gt":"A","category":"instance reasoning","base":"C","donor_index":"mmstar-528","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-528","gt":"B","category":"instance reasoning","base":"D","donor_index":"mmstar-462","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-462","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-330","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-330","gt":"A","category":"fine-grained perception","base":"B","donor_index":"mmstar-1274","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1274","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-20","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"B","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-20","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-970","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-970","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-1362","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"D","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-1362","gt":"A","category":"science & technology","base":"C","donor_index":"mmstar-944","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"B","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-944","gt":"A","category":"logical reasoning","base":"B","donor_index":"mmstar-689","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"C","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-689","gt":"D","category":"instance reasoning","base":"D","donor_index":"mmstar-1099","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1099","gt":"B","category":"math","base":"B","donor_index":"mmstar-531","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"B","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-531","gt":"D","category":"instance reasoning","base":"C","donor_index":"mmstar-562","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"D","tp_blockall":null,"blockq":"D"}
+{"index":"mmstar-562","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1447","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"C","tp_blockall":null,"blockq":"A"}
+{"index":"mmstar-1447","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-665","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"D","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-665","gt":"C","category":"instance reasoning","base":"A","donor_index":"mmstar-1230","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1230","gt":"C","category":"math","base":"D","donor_index":"mmstar-1032","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-1032","gt":"B","category":"math","base":"C","donor_index":"mmstar-1373","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1373","gt":"D","category":"science & technology","base":"C","donor_index":"mmstar-98","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-98","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-421","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-421","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-591","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-591","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-589","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"B","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-589","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-765","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-765","gt":"B","category":"logical reasoning","base":"C","donor_index":"mmstar-1384","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-1384","gt":"A","category":"science & technology","base":"A","donor_index":"mmstar-12","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-12","gt":"A","category":"coarse perception","base":"C","donor_index":"mmstar-618","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"C","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-618","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1106","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-1106","gt":"A","category":"math","base":"A","donor_index":"mmstar-642","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-642","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1372","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1372","gt":"C","category":"science & technology","base":"B","donor_index":"mmstar-1059","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1059","gt":"C","category":"math","base":"C","donor_index":"mmstar-416","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-416","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-539","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-539","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1477","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1477","gt":"D","category":"science & technology","base":"B","donor_index":"mmstar-60","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"D","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-60","gt":"D","category":"coarse perception","base":"B","donor_index":"mmstar-548","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-548","gt":"C","category":"instance reasoning","base":"D","donor_index":"mmstar-749","layer":14,"n_layers":28,"donor_answer":"C","tp":"D","tp_blockq":"D","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-749","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-627","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-627","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-356","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-356","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-637","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"D","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-637","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1171","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1171","gt":"C","category":"math","base":"C","donor_index":"mmstar-646","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-646","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-514","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-514","gt":"C","category":"instance reasoning","base":"D","donor_index":"mmstar-109","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-109","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-1411","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1411","gt":"A","category":"science & technology","base":"A","donor_index":"mmstar-599","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-599","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1018","layer":14,"n_layers":28,"donor_answer":"C","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1018","gt":"C","category":"math","base":"D","donor_index":"mmstar-1180","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1180","gt":"A","category":"math","base":"A","donor_index":"mmstar-1446","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-1446","gt":"A","category":"science & technology","base":"A","donor_index":"mmstar-801","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-801","gt":"D","category":"logical reasoning","base":"C","donor_index":"mmstar-1357","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"C","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1357","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-1285","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1285","gt":"D","category":"science & technology","base":"B","donor_index":"mmstar-242","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-242","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-1455","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1455","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-365","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-365","gt":"A","category":"fine-grained perception","base":"D","donor_index":"mmstar-476","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-476","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-475","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-475","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-101","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"C","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-101","gt":"B","category":"coarse perception","base":"C","donor_index":"mmstar-478","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-478","gt":"B","category":"fine-grained perception","base":"D","donor_index":"mmstar-672","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-672","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-265","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-265","gt":"C","category":"fine-grained perception","base":"B","donor_index":"mmstar-1037","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1037","gt":"D","category":"math","base":"A","donor_index":"mmstar-1228","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"A","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1228","gt":"D","category":"math","base":"D","donor_index":"mmstar-470","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-470","gt":"D","category":"fine-grained perception","base":"C","donor_index":"mmstar-655","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-655","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-206","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-206","gt":"C","category":"coarse perception","base":"C","donor_index":"mmstar-1327","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-1327","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-495","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"C","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-495","gt":"D","category":"fine-grained perception","base":"C","donor_index":"mmstar-166","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"D","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-166","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-448","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-448","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-226","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-226","gt":"C","category":"coarse perception","base":"C","donor_index":"mmstar-792","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-792","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-450","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-450","gt":"D","category":"fine-grained perception","base":"A","donor_index":"mmstar-1495","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1495","gt":"B","category":"science & technology","base":"C","donor_index":"mmstar-947","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-947","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-1348","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1348","gt":"B","category":"science & technology","base":"A","donor_index":"mmstar-766","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-766","gt":"B","category":"logical reasoning","base":"C","donor_index":"mmstar-819","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-819","gt":"D","category":"logical reasoning","base":"B","donor_index":"mmstar-283","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-283","gt":"C","category":"fine-grained perception","base":"B","donor_index":"mmstar-150","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-150","gt":"B","category":"coarse perception","base":"C","donor_index":"mmstar-1462","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"B","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1462","gt":"D","category":"science & technology","base":"B","donor_index":"mmstar-1271","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"D","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-1271","gt":"A","category":"science & technology","base":"D","donor_index":"mmstar-808","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-808","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-1371","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1371","gt":"A","category":"science & technology","base":"B","donor_index":"mmstar-550","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"D","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-550","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-273","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-273","gt":"A","category":"fine-grained perception","base":"C","donor_index":"mmstar-966","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-966","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-420","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"C","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-420","gt":"C","category":"fine-grained perception","base":"A","donor_index":"mmstar-561","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"A","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-561","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-491","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-491","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-1160","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1160","gt":"C","category":"math","base":"C","donor_index":"mmstar-1322","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1322","gt":"C","category":"science & technology","base":"D","donor_index":"mmstar-443","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-443","gt":"C","category":"fine-grained perception","base":"C","donor_index":"mmstar-1366","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1366","gt":"B","category":"science & technology","base":"C","donor_index":"mmstar-1305","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-1305","gt":"B","category":"science & technology","base":"D","donor_index":"mmstar-1038","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1038","gt":"B","category":"math","base":"B","donor_index":"mmstar-691","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-691","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1398","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1398","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-1418","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1418","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-520","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-520","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-1323","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"D","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-1323","gt":"D","category":"science & technology","base":"B","donor_index":"mmstar-986","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-986","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-643","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-643","gt":"D","category":"instance reasoning","base":"B","donor_index":"mmstar-877","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":null,"blockq":"B"}
+{"index":"mmstar-877","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-625","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-625","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1265","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-1265","gt":"C","category":"science & technology","base":"D","donor_index":"mmstar-270","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-270","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-590","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-590","gt":"B","category":"instance reasoning","base":"A","donor_index":"mmstar-474","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-474","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-742","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":null,"blockq":"B"}
+{"index":"mmstar-742","gt":"C","category":"instance reasoning","base":"A","donor_index":"mmstar-170","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-170","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-1007","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1007","gt":"B","category":"math","base":"C","donor_index":"mmstar-405","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-405","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-1174","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-1174","gt":"C","category":"math","base":"B","donor_index":"mmstar-586","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"B","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-586","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1207","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1207","gt":"C","category":"math","base":"C","donor_index":"mmstar-1320","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1320","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-657","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"D","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-657","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1331","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1331","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-457","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-457","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-1229","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"C","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-1229","gt":"D","category":"math","base":"C","donor_index":"mmstar-135","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-135","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-997","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-997","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-957","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-957","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-53","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"B","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-53","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-1020","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1020","gt":"D","category":"math","base":"D","donor_index":"mmstar-729","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-729","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-864","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"C","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-864","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-805","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"D","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-805","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-369","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-369","gt":"D","category":"fine-grained perception","base":"B","donor_index":"mmstar-1036","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1036","gt":"C","category":"math","base":"C","donor_index":"mmstar-159","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-159","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-147","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-147","gt":"B","category":"coarse perception","base":"D","donor_index":"mmstar-1358","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"D","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-1358","gt":"D","category":"science & technology","base":"D","donor_index":"mmstar-956","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-956","gt":"D","category":"logical reasoning","base":"B","donor_index":"mmstar-493","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-493","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-1479","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1479","gt":"B","category":"science & technology","base":"C","donor_index":"mmstar-1223","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-1223","gt":"D","category":"math","base":"D","donor_index":"mmstar-829","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"D","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-829","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-1421","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1421","gt":"A","category":"science & technology","base":"B","donor_index":"mmstar-70","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-70","gt":"B","category":"coarse perception","base":"C","donor_index":"mmstar-636","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-636","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-934","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-934","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-902","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-902","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-1161","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1161","gt":"B","category":"math","base":"C","donor_index":"mmstar-264","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"D","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-264","gt":"A","category":"fine-grained perception","base":"B","donor_index":"mmstar-1424","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"B","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-1424","gt":"A","category":"science & technology","base":"A","donor_index":"mmstar-1043","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"C","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1043","gt":"A","category":"math","base":"A","donor_index":"mmstar-1188","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1188","gt":"C","category":"math","base":"C","donor_index":"mmstar-1082","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1082","gt":"D","category":"math","base":"D","donor_index":"mmstar-1061","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1061","gt":"D","category":"math","base":"D","donor_index":"mmstar-570","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-570","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-72","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-72","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-164","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-164","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-739","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-739","gt":"A","category":"instance reasoning","base":"C","donor_index":"mmstar-684","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"C","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-684","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1444","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-1444","gt":"D","category":"science & technology","base":"D","donor_index":"mmstar-671","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-671","gt":"D","category":"instance reasoning","base":"D","donor_index":"mmstar-386","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"B","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-386","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-517","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-517","gt":"D","category":"instance reasoning","base":"B","donor_index":"mmstar-1200","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1200","gt":"C","category":"math","base":"C","donor_index":"mmstar-173","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-173","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-612","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-612","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-918","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-918","gt":"C","category":"logical reasoning","base":"C","donor_index":"mmstar-198","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-198","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-1129","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1129","gt":"A","category":"math","base":"A","donor_index":"mmstar-1396","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1396","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-444","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-444","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-619","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-619","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-99","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-99","gt":"D","category":"coarse perception","base":"A","donor_index":"mmstar-1443","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1443","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-610","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"C","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-610","gt":"C","category":"instance reasoning","base":"D","donor_index":"mmstar-438","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-438","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-962","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-962","gt":"A","category":"logical reasoning","base":"B","donor_index":"mmstar-1115","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1115","gt":"C","category":"math","base":"C","donor_index":"mmstar-597","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"A","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-597","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-974","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":null,"blockq":"C"}
+{"index":"mmstar-974","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-898","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-898","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-720","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"D","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-720","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-498","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-498","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-711","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-711","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-853","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"D","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-853","gt":"A","category":"logical reasoning","base":"D","donor_index":"mmstar-1302","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1302","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-737","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"C","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-737","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-1050","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1050","gt":"B","category":"math","base":"B","donor_index":"mmstar-983","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-983","gt":"B","category":"logical reasoning","base":"C","donor_index":"mmstar-519","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-519","gt":"D","category":"instance reasoning","base":"D","donor_index":"mmstar-1457","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"D","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1457","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-1334","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1334","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-289","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-289","gt":"D","category":"fine-grained perception","base":"A","donor_index":"mmstar-1425","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-1425","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-1268","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"D","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1268","gt":"A","category":"science & technology","base":"A","donor_index":"mmstar-397","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-397","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-1360","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-1360","gt":"D","category":"science & technology","base":"C","donor_index":"mmstar-761","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-761","gt":"D","category":"logical reasoning","base":"C","donor_index":"mmstar-713","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-713","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1203","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-1203","gt":"A","category":"math","base":"A","donor_index":"mmstar-895","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-895","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-1182","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"A","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-1182","gt":"A","category":"math","base":"B","donor_index":"mmstar-1382","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-1382","gt":"A","category":"science & technology","base":"D","donor_index":"mmstar-1350","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1350","gt":"A","category":"science & technology","base":"D","donor_index":"mmstar-422","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-422","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-529","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-529","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-348","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-348","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-454","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-454","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-130","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-130","gt":"C","category":"coarse perception","base":"C","donor_index":"mmstar-1400","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-1400","gt":"C","category":"science & technology","base":"A","donor_index":"mmstar-904","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"D","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-904","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-183","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-183","gt":"D","category":"coarse perception","base":"D","donor_index":"mmstar-436","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-436","gt":"B","category":"fine-grained perception","base":"A","donor_index":"mmstar-1252","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1252","gt":"A","category":"science & technology","base":"C","donor_index":"mmstar-1325","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1325","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-1078","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1078","gt":"A","category":"math","base":"D","donor_index":"mmstar-149","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"C","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-149","gt":"B","category":"coarse perception","base":"C","donor_index":"mmstar-648","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"B","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-648","gt":"B","category":"instance reasoning","base":"B","donor_index":"mmstar-658","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-658","gt":"D","category":"instance reasoning","base":"D","donor_index":"mmstar-90","layer":14,"n_layers":28,"donor_answer":"B","tp":"C","tp_blockq":"D","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-90","gt":"D","category":"coarse perception","base":"D","donor_index":"mmstar-213","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-213","gt":"A","category":"coarse perception","base":"A","donor_index":"mmstar-959","layer":14,"n_layers":28,"donor_answer":"C","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-959","gt":"A","category":"logical reasoning","base":"B","donor_index":"mmstar-861","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-861","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-1467","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1467","gt":"C","category":"science & technology","base":"C","donor_index":"mmstar-435","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-435","gt":"B","category":"fine-grained perception","base":"A","donor_index":"mmstar-1145","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-1145","gt":"B","category":"math","base":"B","donor_index":"mmstar-641","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-641","gt":"C","category":"instance reasoning","base":"D","donor_index":"mmstar-1047","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"A","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1047","gt":"C","category":"math","base":"C","donor_index":"mmstar-68","layer":14,"n_layers":28,"donor_answer":null,"same_answer":true}
+{"index":"mmstar-68","gt":"A","category":"coarse perception","base":"C","donor_index":"mmstar-364","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-364","gt":"D","category":"fine-grained perception","base":"D","donor_index":"mmstar-1169","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-1169","gt":"A","category":"math","base":"A","donor_index":"mmstar-754","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-754","gt":"B","category":"logical reasoning","base":"B","donor_index":"mmstar-887","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-887","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-1225","layer":14,"n_layers":28,"donor_answer":"A","tp":"D","tp_blockq":"C","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-1225","gt":"C","category":"math","base":"A","donor_index":"mmstar-937","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-937","gt":"A","category":"logical reasoning","base":"B","donor_index":"mmstar-1349","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1349","gt":"D","category":"science & technology","base":"C","donor_index":"mmstar-223","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"B","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-223","gt":"D","category":"coarse perception","base":"D","donor_index":"mmstar-909","layer":14,"n_layers":28,"donor_answer":"C","tp":"D","tp_blockq":"D","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-909","gt":"A","category":"logical reasoning","base":"B","donor_index":"mmstar-137","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-137","gt":"B","category":"coarse perception","base":"B","donor_index":"mmstar-734","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"A","tp_blockall":"B","blockq":"B"}
+{"index":"mmstar-734","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-1079","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1079","gt":"D","category":"math","base":"D","donor_index":"mmstar-497","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-497","gt":"D","category":"fine-grained perception","base":"A","donor_index":"mmstar-1483","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"B","tp_blockall":"C","blockq":"A"}
+{"index":"mmstar-1483","gt":"D","category":"science & technology","base":"D","donor_index":"mmstar-1149","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-1149","gt":"B","category":"math","base":"A","donor_index":"mmstar-1426","layer":14,"n_layers":28,"donor_answer":"B","tp":"A","tp_blockq":"B","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1426","gt":"B","category":"science & technology","base":"B","donor_index":"mmstar-831","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-831","gt":"B","category":"logical reasoning","base":"D","donor_index":"mmstar-851","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
+{"index":"mmstar-851","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-258","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-258","gt":"C","category":"fine-grained perception","base":"C","donor_index":"mmstar-1118","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"A","tp_blockall":"A","blockq":"A"}
+{"index":"mmstar-1118","gt":"A","category":"math","base":"A","donor_index":"mmstar-922","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-922","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-36","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-36","gt":"B","category":"coarse perception","base":"C","donor_index":"mmstar-929","layer":14,"n_layers":28,"donor_answer":"A","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-929","gt":"B","category":"logical reasoning","base":"C","donor_index":"mmstar-426","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"D","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-426","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-1448","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1448","gt":"A","category":"science & technology","base":"C","donor_index":"mmstar-1052","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-1052","gt":"D","category":"math","base":"B","donor_index":"mmstar-1487","layer":14,"n_layers":28,"donor_answer":"B","same_answer":true}
+{"index":"mmstar-1487","gt":"C","category":"science & technology","base":"B","donor_index":"mmstar-251","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"D","tp_blockall":null,"blockq":"D"}
+{"index":"mmstar-251","gt":"D","category":"fine-grained perception","base":"C","donor_index":"mmstar-924","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"A","tp_blockall":"A","blockq":"C"}
+{"index":"mmstar-924","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-1258","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1258","gt":"B","category":"science & technology","base":"A","donor_index":"mmstar-721","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"A","tp_blockall":"D","blockq":"D"}
+{"index":"mmstar-721","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-1248","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-1248","gt":"D","category":"math","base":"C","donor_index":"mmstar-237","layer":14,"n_layers":28,"donor_answer":"A","tp":"C","tp_blockq":"B","tp_blockall":"C","blockq":"C"}
+{"index":"mmstar-237","gt":"D","category":"coarse perception","base":"D","donor_index":"mmstar-360","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"D","tp_blockall":"B","blockq":"D"}
+{"index":"mmstar-360","gt":"A","category":"fine-grained perception","base":"A","donor_index":"mmstar-285","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"A","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-285","gt":"C","category":"fine-grained perception","base":"C","donor_index":"mmstar-1450","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-1450","gt":"A","category":"science & technology","base":"D","donor_index":"mmstar-292","layer":14,"n_layers":28,"donor_answer":"C","tp":"C","tp_blockq":"C","tp_blockall":"C","blockq":"D"}
+{"index":"mmstar-292","gt":"D","category":"fine-grained perception","base":"A","donor_index":"mmstar-654","layer":14,"n_layers":28,"donor_answer":"D","tp":"A","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-654","gt":"C","category":"instance reasoning","base":"C","donor_index":"mmstar-26","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"C"}
+{"index":"mmstar-26","gt":"B","category":"coarse perception","base":"A","donor_index":"mmstar-1105","layer":14,"n_layers":28,"donor_answer":"D","tp":"B","tp_blockq":"A","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1105","gt":"D","category":"math","base":"A","donor_index":"mmstar-1338","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1338","gt":"D","category":"science & technology","base":"C","donor_index":"mmstar-620","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"A","tp_blockall":"B","blockq":"C"}
+{"index":"mmstar-620","gt":"A","category":"instance reasoning","base":"A","donor_index":"mmstar-382","layer":14,"n_layers":28,"donor_answer":"D","tp":"D","tp_blockq":"D","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-382","gt":"B","category":"fine-grained perception","base":"B","donor_index":"mmstar-1063","layer":14,"n_layers":28,"donor_answer":"D","tp":"C","tp_blockq":"A","tp_blockall":"A","blockq":"B"}
+{"index":"mmstar-1063","gt":"D","category":"math","base":"A","donor_index":"mmstar-1310","layer":14,"n_layers":28,"donor_answer":"A","same_answer":true}
+{"index":"mmstar-1310","gt":"A","category":"science & technology","base":"D","donor_index":"mmstar-1151","layer":14,"n_layers":28,"donor_answer":"C","tp":"B","tp_blockq":"C","tp_blockall":"B","blockq":"A"}
+{"index":"mmstar-1151","gt":"D","category":"math","base":"B","donor_index":"mmstar-949","layer":14,"n_layers":28,"donor_answer":"A","tp":"A","tp_blockq":"B","tp_blockall":"A","blockq":"D"}
+{"index":"mmstar-949","gt":"A","category":"logical reasoning","base":"A","donor_index":"mmstar-1021","layer":14,"n_layers":28,"donor_answer":"B","tp":"B","tp_blockq":"B","tp_blockall":"D","blockq":"B"}
+{"index":"mmstar-1021","gt":"C","category":"math","base":"B","donor_index":"mmstar-1054","layer":14,"n_layers":28,"donor_answer":"E","tp":"A","tp_blockq":"D","tp_blockall":"C","blockq":"B"}
+{"index":"mmstar-1054","gt":"D","category":"math","base":"E","donor_index":"mmstar-1213","layer":14,"n_layers":28,"donor_answer":"B","tp":"D","tp_blockq":"A","tp_blockall":"D","blockq":"A"}
+{"index":"mmstar-1213","gt":"C","category":"math","base":"C","donor_index":"mmstar-888","layer":14,"n_layers":28,"donor_answer":"C","same_answer":true}
+{"index":"mmstar-888","gt":"D","category":"logical reasoning","base":"D","donor_index":"mmstar-876","layer":14,"n_layers":28,"donor_answer":"D","same_answer":true}
