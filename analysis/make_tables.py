@@ -204,6 +204,7 @@ lines = [r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}" + cols + r"@{}}"
          "Model & " + " & ".join([r"Base & $\Delta$Gen. & $\Delta$Prompt"] * len(DATASETS)) + r" \\",
          r"\midrule"]
 agg = {ds: {"n": 0, "b": 0.0, "g": 0.0, "p": 0.0} for ds in DATASETS}
+ROWS = {}
 for cm, name in CORE.items():
     cells = []
     for ds in DATASETS:
@@ -219,23 +220,22 @@ for cm, name in CORE.items():
         n = len(rs)
         agg[ds]["n"] += n; agg[ds]["b"] += b * n
         agg[ds]["g"] += ga * n; agg[ds]["p"] += pa * n
-    lines.append(f"{name} & " + " & ".join(cells) + r" \\")
+    ROWS[name] = f"{name} & " + " & ".join(cells) + r" \\"
 cells = []
 for ds in DATASETS:
     a = agg[ds]
     b, g, p = a["b"] / a["n"], a["g"] / a["n"], a["p"] / a["n"]
     cells += [f"\\textbf{{{100*b:.1f}}}", f"\\textbf{{{sg(100*(g-b))}}}",
               f"\\textbf{{{sg(100*(p-b))}}}"]
-lines += [r"\midrule", r"\textbf{All models} & " + " & ".join(cells) + r" \\"]
+# the pooled row covers the eight 2B-12B models only; it is printed last (see below)
+POOLED = r"\textbf{All 2B--12B models} & " + " & ".join(cells) + r" \\"
 
-# ---- larger models, after the 8-model pooled row ----
+# ---- camera-ready: the two larger models, listed with their families (not in the pooled row) ----
 # MMStar: first 600 items; MathVista and MMMU: full sets (4-bit NF4 language model).
 # Same scoring as the rows above (base over parsed base letters; each condition over its parsed
 # letters), same rounding, and, like every other row of this table, no significance marks in the
 # cells (significance is stated in the caption). McNemar p-values are printed for the caption.
 LARGE_STATS = {}
-lines += [r"\midrule",
-          r"\multicolumn{10}{@{}l}{\emph{Larger models}} \\"]
 for cm, name in LARGE.items():
     cells = []
     for ds in DATASETS:
@@ -257,8 +257,12 @@ for cm, name in LARGE.items():
                                            n_gen=sum(g is not None for _, _, g, _ in rs),
                                            n_prompt=sum(p is not None for _, _, _, p in rs))
         cells += [f"{100*b:.1f}", sg(100*(ga-b)), sg(100*(pa-b))]
-    lines.append(f"{name} & " + " & ".join(cells) + r" \\")
-lines += [r"\bottomrule", r"\end{tabular*}"]
+    ROWS[name] = f"{name} & " + " & ".join(cells) + r" \\"
+# one block of ten models, grouped by family and size, then the 8-model pooled row
+ROW_ORDER = ["Qwen2.5-VL-3B", "Qwen2.5-VL-7B", "Qwen2.5-VL-32B", "InternVL3-2B", "InternVL3-8B",
+             "InternVL3-14B", "Idefics2-8B", "LLaVA-OneVision-7B", "Gemma3-4B", "Gemma3-12B"]
+lines += [ROWS[nm] for nm in ROW_ORDER if nm in ROWS]
+lines += [r"\midrule", POOLED, r"\bottomrule", r"\end{tabular*}"]
 w("main_tab1_accuracy.tex", "\n".join(lines))
 print("larger models:", json.dumps(LARGE_STATS, indent=1))
 
