@@ -486,7 +486,7 @@ def t_lateral():
     body.append(bold_row(["All", thousands(v["n"]), f"{100*v['lateral']/v['n']:.1f}", f"{100*v['lateral']/v['flips']:.0f}"]))
     write("tab_lateral.tex", "plain", 4, hdr, body, sep=10)
 
-    Pp = D["core"]["population"]["fixed"]   # corrected runs, as in Table 1 (camera-ready)
+    Pp = D["core"]["population"]["fixed"]   # the same runs as Table 1
     DSN = {"mmstar": "MMStar", "mathvista": "MathVista", "mmmu": "MMMU"}
     hdr = [r" & \multicolumn{3}{c}{\textbf{Valid outputs (Table 1)}} & \multicolumn{3}{c}{\textbf{Fixed population}} \\",
            r"\cmidrule(lr){2-4} \cmidrule(lr){5-7}",

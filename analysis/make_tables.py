@@ -227,10 +227,10 @@ for ds in DATASETS:
     b, g, p = a["b"] / a["n"], a["g"] / a["n"], a["p"] / a["n"]
     cells += [f"\\textbf{{{100*b:.1f}}}", f"\\textbf{{{sg(100*(g-b))}}}",
               f"\\textbf{{{sg(100*(p-b))}}}"]
-# the pooled row covers the eight 2B-12B models only; it is printed last (see below)
-POOLED = r"\textbf{All 2B--12B models} & " + " & ".join(cells) + r" \\"
+# the pooled row covers the eight small (2B-12B) models only; it closes their group (see below)
+POOLED = r"\textbf{All small models} & " + " & ".join(cells) + r" \\"
 
-# ---- camera-ready: the two larger models, listed with their families (not in the pooled row) ----
+# ---- the two large models (InternVL3-14B, Qwen2.5-VL-32B); listed in their own group, not pooled ----
 # MMStar: first 600 items; MathVista and MMMU: full sets (4-bit NF4 language model).
 # Same scoring as the rows above (base over parsed base letters; each condition over its parsed
 # letters), same rounding, and, like every other row of this table, no significance marks in the
@@ -258,11 +258,17 @@ for cm, name in LARGE.items():
                                            n_prompt=sum(p is not None for _, _, _, p in rs))
         cells += [f"{100*b:.1f}", sg(100*(ga-b)), sg(100*(pa-b))]
     ROWS[name] = f"{name} & " + " & ".join(cells) + r" \\"
-# one block of ten models, grouped by family and size, then the 8-model pooled row
-ROW_ORDER = ["Qwen2.5-VL-3B", "Qwen2.5-VL-7B", "Qwen2.5-VL-32B", "InternVL3-2B", "InternVL3-8B",
-             "InternVL3-14B", "Idefics2-8B", "LLaVA-OneVision-7B", "Gemma3-4B", "Gemma3-12B"]
-lines += [ROWS[nm] for nm in ROW_ORDER if nm in ROWS]
-lines += [r"\midrule", POOLED, r"\bottomrule", r"\end{tabular*}"]
+# two labelled groups: the eight small models and their pooled row, then the two large models
+def group(label):
+    """full-width navy band with a white bold label (colortbl)"""
+    return (r"\rowcolor{lwsnavy}\multicolumn{%d}{@{}l@{}}{\hspace{3pt}\textcolor{white}{%s}} \\"
+            % (1 + 3 * len(DATASETS), label))
+SMALL = ["Qwen2.5-VL-3B", "Qwen2.5-VL-7B", "InternVL3-2B", "InternVL3-8B",
+         "Idefics2-8B", "LLaVA-OneVision-7B", "Gemma3-4B", "Gemma3-12B"]
+lines += [group(r"\textbf{Small models} (2B--12B)")] + [ROWS[nm] for nm in SMALL]
+lines += [r"\midrule", POOLED]
+lines += [group(r"\textbf{Large models} (14B--32B)")] + [ROWS[nm] for nm in LARGE.values() if nm in ROWS]
+lines += [r"\bottomrule", r"\end{tabular*}"]
 w("main_tab1_accuracy.tex", "\n".join(lines))
 print("larger models:", json.dumps(LARGE_STATS, indent=1))
 
@@ -371,9 +377,7 @@ lines = [r"\begin{tabular}{cll" + "r" * len(SITES) + r"}",
 def wii_file(cm, ds):
     """Corruption-site summary file of one model and benchmark (results/where_is_image)."""
     fx = os.path.join(BASE, "where_is_image", f"{HFN[cm]}_{ds}.json")
-    if C.MODE != "submitted" and os.path.exists(fx):
-        return fx
-    return os.path.join(BASE, "where_is_image", f"{HFN[cm]}_{ds}.json")
+    return fx
 
 
 for di, ds in enumerate(("mmstar", "mathvista")):

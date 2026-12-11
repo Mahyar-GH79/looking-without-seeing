@@ -293,7 +293,7 @@
 {"index":"mmstar-949","gt":"A","base":"A","gen_ko_stored":"A","n_cand":93,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
 {"index":"mmstar-1021","gt":"C","base":"B","gen_ko_stored":"B","n_cand":159,"n_img":320,"rand@0.25":{"letter":"B","k":40}}
 {"index":"mmstar-1054","gt":"D","base":"C","gen_ko_stored":"C","n_cand":135,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
-{"index":"mmstar-1213","gt":"C","base":"A","gen_ko_stored":"A","n_cand":144,"n_img":320,"rand@0.25":{"letter":"C","k":36}}
+{"index":"mmstar-1213","gt":"C","base":"D","gen_ko_stored":"A","n_cand":144,"n_img":320,"rand@0.25":{"letter":"C","k":36}}
 {"index":"mmstar-888","gt":"D","base":"D","gen_ko_stored":"D","n_cand":124,"n_img":320,"rand@0.25":{"letter":"A","k":31}}
 {"index":"mmstar-876","gt":"C","base":"C","gen_ko_stored":"C","n_cand":148,"n_img":320,"rand@0.25":{"letter":"C","k":37}}
 {"index":"mmstar-1216","gt":"A","base":"B","gen_ko_stored":"B","n_cand":184,"n_img":320,"rand@0.25":{"letter":"A","k":46}}
@@ -310,7 +310,7 @@
 {"index":"mmstar-56","gt":"A","base":"B","gen_ko_stored":"B","n_cand":95,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-1187","gt":"A","base":"A","gen_ko_stored":"A","n_cand":131,"n_img":320,"rand@0.25":{"letter":"A","k":33}}
 {"index":"mmstar-1031","gt":"C","base":"D","gen_ko_stored":"D","n_cand":152,"n_img":320,"rand@0.25":{"letter":"D","k":38}}
-{"index":"mmstar-400","gt":"C","base":"C","gen_ko_stored":"C","n_cand":96,"n_img":320,"rand@0.25":{"letter":"D","k":24}}
+{"index":"mmstar-400","gt":"C","base":"C","gen_ko_stored":"C","n_cand":96,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-220","gt":"C","base":"C","gen_ko_stored":"C","n_cand":93,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
 {"index":"mmstar-49","gt":"A","base":"A","gen_ko_stored":"B","n_cand":93,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
 {"index":"mmstar-584","gt":"D","base":"B","gen_ko_stored":"B","n_cand":121,"n_img":320,"rand@0.25":{"letter":"A","k":30}}
@@ -392,7 +392,7 @@
 {"index":"mmstar-234","gt":"D","base":"D","gen_ko_stored":"D","n_cand":124,"n_img":320,"rand@0.25":{"letter":"D","k":31}}
 {"index":"mmstar-1086","gt":"A","base":"A","gen_ko_stored":"B","n_cand":185,"n_img":320,"rand@0.25":{"letter":"A","k":46}}
 {"index":"mmstar-195","gt":"B","base":"B","gen_ko_stored":"B","n_cand":93,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
-{"index":"mmstar-998","gt":"B","base":"E","gen_ko_stored":"A","n_cand":153,"n_img":320,"rand@0.25":{"letter":null,"k":38}}
+{"index":"mmstar-998","gt":"B","base":"E","gen_ko_stored":"A","n_cand":153,"n_img":320,"rand@0.25":{"letter":"A","k":38}}
 {"index":"mmstar-1119","gt":"A","base":"B","gen_ko_stored":"B","n_cand":189,"n_img":320,"rand@0.25":{"letter":"B","k":47}}
 {"index":"mmstar-17","gt":"C","base":"D","gen_ko_stored":"D","n_cand":97,"n_img":320,"rand@0.25":{"letter":"D","k":24}}
 {"index":"mmstar-769","gt":"D","base":"D","gen_ko_stored":"D","n_cand":148,"n_img":320,"rand@0.25":{"letter":"D","k":37}}
@@ -400,11 +400,11 @@
 {"index":"mmstar-402","gt":"C","base":"C","gen_ko_stored":"C","n_cand":97,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
 {"index":"mmstar-803","gt":"A","base":"A","gen_ko_stored":"A","n_cand":133,"n_img":320,"rand@0.25":{"letter":"A","k":33}}
 {"index":"mmstar-1112","gt":"C","base":"C","gen_ko_stored":"C","n_cand":134,"n_img":320,"rand@0.25":{"letter":"C","k":34}}
-{"index":"mmstar-1267","gt":"D","base":"E","gen_ko_stored":"A","n_cand":92,"n_img":320,"rand@0.25":{"letter":"E","k":23}}
+{"index":"mmstar-1267","gt":"D","base":"A","gen_ko_stored":"A","n_cand":92,"n_img":320,"rand@0.25":{"letter":"E","k":23}}
 {"index":"mmstar-124","gt":"B","base":"B","gen_ko_stored":"B","n_cand":99,"n_img":320,"rand@0.25":{"letter":"B","k":25}}
 {"index":"mmstar-120","gt":"A","base":"A","gen_ko_stored":"A","n_cand":95,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-1165","gt":"B","base":"B","gen_ko_stored":"A","n_cand":222,"n_img":320,"rand@0.25":{"letter":"B","k":56}}
-{"index":"mmstar-253","gt":"C","base":"A","gen_ko_stored":"C","n_cand":159,"n_img":320,"rand@0.25":{"letter":"B","k":40}}
+{"index":"mmstar-253","gt":"C","base":"C","gen_ko_stored":"C","n_cand":159,"n_img":320,"rand@0.25":{"letter":"D","k":40}}
 {"index":"mmstar-1367","gt":"B","base":"A","gen_ko_stored":"A","n_cand":107,"n_img":320,"rand@0.25":{"letter":"D","k":27}}
 {"index":"mmstar-269","gt":"D","base":"D","gen_ko_stored":"D","n_cand":124,"n_img":320,"rand@0.25":{"letter":"D","k":31}}
 {"index":"mmstar-1445","gt":"B","base":"B","gen_ko_stored":"B","n_cand":94,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
@@ -474,7 +474,7 @@
 {"index":"mmstar-813","gt":"A","base":"A","gen_ko_stored":"A","n_cand":135,"n_img":320,"rand@0.25":{"letter":"D","k":34}}
 {"index":"mmstar-38","gt":"A","base":"D","gen_ko_stored":"D","n_cand":113,"n_img":320,"rand@0.25":{"letter":"D","k":28}}
 {"index":"mmstar-1226","gt":"D","base":"D","gen_ko_stored":"D","n_cand":220,"n_img":320,"rand@0.25":{"letter":"B","k":55}}
-{"index":"mmstar-74","gt":"A","base":"C","gen_ko_stored":"C","n_cand":94,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
+{"index":"mmstar-74","gt":"A","base":"C","gen_ko_stored":"A","n_cand":94,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
 {"index":"mmstar-1110","gt":"A","base":"B","gen_ko_stored":"B","n_cand":129,"n_img":320,"rand@0.25":{"letter":"A","k":32}}
 {"index":"mmstar-572","gt":"C","base":"C","gen_ko_stored":"C","n_cand":89,"n_img":320,"rand@0.25":{"letter":"c","k":22}}
 {"index":"mmstar-782","gt":"B","base":"D","gen_ko_stored":"C","n_cand":143,"n_img":320,"rand@0.25":{"letter":"C","k":36}}
@@ -533,7 +533,7 @@
 {"index":"mmstar-1288","gt":"B","base":"B","gen_ko_stored":"B","n_cand":95,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-423","gt":"A","base":"C","gen_ko_stored":"C","n_cand":109,"n_img":320,"rand@0.25":{"letter":"C","k":27}}
 {"index":"mmstar-1458","gt":"A","base":"A","gen_ko_stored":"A","n_cand":117,"n_img":320,"rand@0.25":{"letter":"A","k":29}}
-{"index":"mmstar-342","gt":"B","base":"D","gen_ko_stored":"A","n_cand":102,"n_img":320,"rand@0.25":{"letter":"C","k":26}}
+{"index":"mmstar-342","gt":"B","base":"D","gen_ko_stored":"A","n_cand":102,"n_img":320,"rand@0.25":{"letter":"B","k":26}}
 {"index":"mmstar-340","gt":"B","base":"C","gen_ko_stored":"C","n_cand":97,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
 {"index":"mmstar-799","gt":"D","base":"B","gen_ko_stored":"E","n_cand":126,"n_img":320,"rand@0.25":{"letter":"B","k":32}}
 {"index":"mmstar-606","gt":"B","base":"B","gen_ko_stored":"B","n_cand":135,"n_img":320,"rand@0.25":{"letter":"A","k":34}}
@@ -579,7 +579,7 @@
 {"index":"mmstar-596","gt":"A","base":"A","gen_ko_stored":"D","n_cand":143,"n_img":320,"rand@0.25":{"letter":"A","k":36}}
 {"index":"mmstar-1085","gt":"B","base":"A","gen_ko_stored":"A","n_cand":213,"n_img":320,"rand@0.25":{"letter":"A","k":53}}
 {"index":"mmstar-635","gt":"C","base":"A","gen_ko_stored":"A","n_cand":101,"n_img":320,"rand@0.25":{"letter":"C","k":25}}
-{"index":"mmstar-1142","gt":"D","base":"C","gen_ko_stored":"A","n_cand":136,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
+{"index":"mmstar-1142","gt":"D","base":"B","gen_ko_stored":"A","n_cand":136,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
 {"index":"mmstar-238","gt":"D","base":"D","gen_ko_stored":"D","n_cand":92,"n_img":320,"rand@0.25":{"letter":"D","k":23}}
 {"index":"mmstar-767","gt":"C","base":"A","gen_ko_stored":"A","n_cand":96,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-87","gt":"C","base":"D","gen_ko_stored":"D","n_cand":91,"n_img":320,"rand@0.25":{"letter":"D","k":23}}
@@ -611,7 +611,7 @@
 {"index":"mmstar-162","gt":"A","base":"A","gen_ko_stored":"A","n_cand":98,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-1192","gt":"A","base":"A","gen_ko_stored":"A","n_cand":145,"n_img":320,"rand@0.25":{"letter":"C","k":36}}
 {"index":"mmstar-188","gt":"A","base":"D","gen_ko_stored":"D","n_cand":92,"n_img":320,"rand@0.25":{"letter":"D","k":23}}
-{"index":"mmstar-1189","gt":"A","base":"A","gen_ko_stored":"D","n_cand":153,"n_img":320,"rand@0.25":{"letter":"A","k":38}}
+{"index":"mmstar-1189","gt":"A","base":"A","gen_ko_stored":"D","n_cand":153,"n_img":320,"rand@0.25":{"letter":"D","k":38}}
 {"index":"mmstar-321","gt":"B","base":"B","gen_ko_stored":"B","n_cand":96,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-1297","gt":"C","base":"A","gen_ko_stored":"A","n_cand":119,"n_img":320,"rand@0.25":{"letter":"A","k":30}}
 {"index":"mmstar-1201","gt":"D","base":"A","gen_ko_stored":"A","n_cand":177,"n_img":320,"rand@0.25":{"letter":"A","k":44}}
@@ -688,10 +688,10 @@
 {"index":"mmstar-1040","gt":"A","base":"D","gen_ko_stored":"A","n_cand":122,"n_img":320,"rand@0.25":{"letter":"C","k":30}}
 {"index":"mmstar-580","gt":"B","base":"B","gen_ko_stored":"B","n_cand":127,"n_img":320,"rand@0.25":{"letter":"B","k":32}}
 {"index":"mmstar-63","gt":"B","base":"B","gen_ko_stored":"B","n_cand":91,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
-{"index":"mmstar-1284","gt":"B","base":"A","gen_ko_stored":"B","n_cand":293,"n_img":320,"rand@0.25":{"letter":"B","k":73}}
+{"index":"mmstar-1284","gt":"B","base":"C","gen_ko_stored":"A","n_cand":293,"n_img":320,"rand@0.25":{"letter":"B","k":73}}
 {"index":"mmstar-305","gt":"B","base":"C","gen_ko_stored":"C","n_cand":95,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-1172","gt":"A","base":"A","gen_ko_stored":"A","n_cand":188,"n_img":320,"rand@0.25":{"letter":"A","k":47}}
-{"index":"mmstar-1318","gt":"B","base":"G","gen_ko_stored":"C","n_cand":93,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
+{"index":"mmstar-1318","gt":"B","base":"B","gen_ko_stored":"C","n_cand":93,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
 {"index":"mmstar-543","gt":"C","base":"C","gen_ko_stored":"C","n_cand":127,"n_img":320,"rand@0.25":{"letter":"C","k":32}}
 {"index":"mmstar-566","gt":"A","base":"A","gen_ko_stored":"B","n_cand":101,"n_img":320,"rand@0.25":{"letter":"B","k":25}}
 {"index":"mmstar-660","gt":"B","base":"B","gen_ko_stored":"B","n_cand":106,"n_img":320,"rand@0.25":{"letter":"B","k":26}}
@@ -794,13 +794,13 @@
 {"index":"mmstar-735","gt":"B","base":"B","gen_ko_stored":"B","n_cand":106,"n_img":320,"rand@0.25":{"letter":"B","k":26}}
 {"index":"mmstar-683","gt":"A","base":"B","gen_ko_stored":"A","n_cand":136,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
 {"index":"mmstar-467","gt":"C","base":"D","gen_ko_stored":"D","n_cand":94,"n_img":320,"rand@0.25":{"letter":"D","k":24}}
-{"index":"mmstar-197","gt":"B","base":"B","gen_ko_stored":"B","n_cand":93,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
+{"index":"mmstar-197","gt":"B","base":"B","gen_ko_stored":"B","n_cand":93,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
 {"index":"mmstar-1497","gt":"C","base":"D","gen_ko_stored":"D","n_cand":90,"n_img":320,"rand@0.25":{"letter":"D","k":22}}
 {"index":"mmstar-192","gt":"A","base":"A","gen_ko_stored":"A","n_cand":95,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-963","gt":"B","base":"A","gen_ko_stored":"A","n_cand":138,"n_img":320,"rand@0.25":{"letter":"A","k":34}}
-{"index":"mmstar-1492","gt":"A","base":"A","gen_ko_stored":"C","n_cand":94,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
+{"index":"mmstar-1492","gt":"A","base":"A","gen_ko_stored":"D","n_cand":94,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-560","gt":"B","base":"B","gen_ko_stored":"B","n_cand":106,"n_img":320,"rand@0.25":{"letter":"B","k":26}}
-{"index":"mmstar-848","gt":"D","base":"D","gen_ko_stored":"D","n_cand":140,"n_img":320,"rand@0.25":{"letter":"C","k":35}}
+{"index":"mmstar-848","gt":"D","base":"D","gen_ko_stored":"D","n_cand":140,"n_img":320,"rand@0.25":{"letter":"B","k":35}}
 {"index":"mmstar-331","gt":"D","base":"C","gen_ko_stored":"C","n_cand":91,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
 {"index":"mmstar-914","gt":"B","base":"B","gen_ko_stored":"B","n_cand":135,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
 {"index":"mmstar-771","gt":"D","base":"C","gen_ko_stored":"C","n_cand":138,"n_img":320,"rand@0.25":{"letter":"D","k":34}}
@@ -840,7 +840,7 @@
 {"index":"mmstar-802","gt":"C","base":"A","gen_ko_stored":"B","n_cand":101,"n_img":320,"rand@0.25":{"letter":"A","k":25}}
 {"index":"mmstar-86","gt":"A","base":"A","gen_ko_stored":"A","n_cand":99,"n_img":320,"rand@0.25":{"letter":"A","k":25}}
 {"index":"mmstar-926","gt":"C","base":"B","gen_ko_stored":"D","n_cand":89,"n_img":320,"rand@0.25":{"letter":"B","k":22}}
-{"index":"mmstar-868","gt":"A","base":"A","gen_ko_stored":"B","n_cand":362,"n_img":320,"rand@0.25":{"letter":"A","k":90}}
+{"index":"mmstar-868","gt":"A","base":"A","gen_ko_stored":"B","n_cand":362,"n_img":320,"rand@0.25":{"letter":"B","k":90}}
 {"index":"mmstar-140","gt":"A","base":"B","gen_ko_stored":"A","n_cand":94,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-503","gt":"C","base":"C","gen_ko_stored":"C","n_cand":147,"n_img":320,"rand@0.25":{"letter":"D","k":37}}
 {"index":"mmstar-677","gt":"A","base":"A","gen_ko_stored":"A","n_cand":102,"n_img":320,"rand@0.25":{"letter":"A","k":26}}
@@ -941,7 +941,7 @@
 {"index":"mmstar-1374","gt":"C","base":"A","gen_ko_stored":"A","n_cand":95,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-1259","gt":"D","base":"B","gen_ko_stored":"B","n_cand":93,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
 {"index":"mmstar-407","gt":"C","base":"D","gen_ko_stored":"D","n_cand":101,"n_img":320,"rand@0.25":{"letter":"D","k":25}}
-{"index":"mmstar-928","gt":"C","base":"C","gen_ko_stored":"C","n_cand":91,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
+{"index":"mmstar-928","gt":"C","base":"A","gen_ko_stored":"C","n_cand":91,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
 {"index":"mmstar-631","gt":"C","base":"C","gen_ko_stored":"C","n_cand":93,"n_img":320,"rand@0.25":{"letter":"C","k":23}}
 {"index":"mmstar-752","gt":"D","base":"C","gen_ko_stored":"C","n_cand":109,"n_img":320,"rand@0.25":{"letter":"B","k":27}}
 {"index":"mmstar-24","gt":"C","base":"C","gen_ko_stored":"C","n_cand":97,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
@@ -989,7 +989,7 @@
 {"index":"mmstar-727","gt":"B","base":"B","gen_ko_stored":"B","n_cand":97,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
 {"index":"mmstar-205","gt":"B","base":"B","gen_ko_stored":"B","n_cand":99,"n_img":320,"rand@0.25":{"letter":"B","k":25}}
 {"index":"mmstar-533","gt":"B","base":"C","gen_ko_stored":"C","n_cand":113,"n_img":320,"rand@0.25":{"letter":"C","k":28}}
-{"index":"mmstar-1233","gt":"C","base":"B","gen_ko_stored":"A","n_cand":143,"n_img":320,"rand@0.25":{"letter":"B","k":36}}
+{"index":"mmstar-1233","gt":"C","base":"B","gen_ko_stored":"A","n_cand":143,"n_img":320,"rand@0.25":{"letter":"A","k":36}}
 {"index":"mmstar-1232","gt":"B","base":"B","gen_ko_stored":"D","n_cand":143,"n_img":320,"rand@0.25":{"letter":"B","k":36}}
 {"index":"mmstar-455","gt":"B","base":"A","gen_ko_stored":"A","n_cand":93,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
 {"index":"mmstar-1403","gt":"B","base":"D","gen_ko_stored":"D","n_cand":100,"n_img":320,"rand@0.25":{"letter":"D","k":25}}
@@ -1022,7 +1022,7 @@
 {"index":"mmstar-518","gt":"B","base":"D","gen_ko_stored":"D","n_cand":142,"n_img":320,"rand@0.25":{"letter":"D","k":36}}
 {"index":"mmstar-1423","gt":"B","base":"C","gen_ko_stored":"B","n_cand":92,"n_img":320,"rand@0.25":{"letter":"G","k":23}}
 {"index":"mmstar-958","gt":"B","base":"B","gen_ko_stored":"B","n_cand":114,"n_img":320,"rand@0.25":{"letter":"B","k":28}}
-{"index":"mmstar-678","gt":"A","base":"B","gen_ko_stored":"B","n_cand":113,"n_img":320,"rand@0.25":{"letter":"B","k":28}}
+{"index":"mmstar-678","gt":"A","base":"B","gen_ko_stored":"A","n_cand":113,"n_img":320,"rand@0.25":{"letter":"A","k":28}}
 {"index":"mmstar-133","gt":"D","base":"D","gen_ko_stored":"D","n_cand":105,"n_img":320,"rand@0.25":{"letter":"B","k":26}}
 {"index":"mmstar-229","gt":"C","base":"C","gen_ko_stored":"C","n_cand":187,"n_img":320,"rand@0.25":{"letter":"C","k":47}}
 {"index":"mmstar-411","gt":"D","base":"D","gen_ko_stored":"D","n_cand":95,"n_img":320,"rand@0.25":{"letter":"D","k":24}}
@@ -1046,7 +1046,7 @@
 {"index":"mmstar-127","gt":"A","base":"A","gen_ko_stored":"A","n_cand":95,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
 {"index":"mmstar-272","gt":"C","base":"D","gen_ko_stored":"D","n_cand":101,"n_img":320,"rand@0.25":{"letter":"D","k":25}}
 {"index":"mmstar-1215","gt":"D","base":"A","gen_ko_stored":"D","n_cand":127,"n_img":320,"rand@0.25":{"letter":"C","k":32}}
-{"index":"mmstar-740","gt":"B","base":"B","gen_ko_stored":"A","n_cand":93,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
+{"index":"mmstar-740","gt":"B","base":"B","gen_ko_stored":"A","n_cand":93,"n_img":320,"rand@0.25":{"letter":"B","k":23}}
 {"index":"mmstar-788","gt":"B","base":"B","gen_ko_stored":"D","n_cand":136,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
 {"index":"mmstar-579","gt":"C","base":"C","gen_ko_stored":"C","n_cand":103,"n_img":320,"rand@0.25":{"letter":"C","k":26}}
 {"index":"mmstar-578","gt":"A","base":"A","gen_ko_stored":"A","n_cand":102,"n_img":320,"rand@0.25":{"letter":"A","k":26}}
@@ -1061,7 +1061,7 @@
 {"index":"mmstar-1124","gt":"B","base":"B","gen_ko_stored":"B","n_cand":137,"n_img":320,"rand@0.25":{"letter":"B","k":34}}
 {"index":"mmstar-128","gt":"D","base":"C","gen_ko_stored":"D","n_cand":99,"n_img":320,"rand@0.25":{"letter":"D","k":25}}
 {"index":"mmstar-148","gt":"C","base":"C","gen_ko_stored":"A","n_cand":94,"n_img":320,"rand@0.25":{"letter":"C","k":24}}
-{"index":"mmstar-927","gt":"C","base":"C","gen_ko_stored":"C","n_cand":89,"n_img":320,"rand@0.25":{"letter":"B","k":22}}
+{"index":"mmstar-927","gt":"C","base":"C","gen_ko_stored":"D","n_cand":89,"n_img":320,"rand@0.25":{"letter":"B","k":22}}
 {"index":"mmstar-1482","gt":"B","base":"D","gen_ko_stored":"D","n_cand":94,"n_img":320,"rand@0.25":{"letter":"D","k":24}}
 {"index":"mmstar-295","gt":"C","base":"A","gen_ko_stored":"B","n_cand":94,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
 {"index":"mmstar-252","gt":"B","base":"C","gen_ko_stored":"C","n_cand":94,"n_img":320,"rand@0.25":{"letter":"B","k":24}}
@@ -1347,7 +1347,7 @@
 {"index":"mmstar-1295","gt":"A","base":"A","gen_ko_stored":"A","n_cand":118,"n_img":320,"rand@0.25":{"letter":"D","k":30}}
 {"index":"mmstar-249","gt":"A","base":"A","gen_ko_stored":"A","n_cand":91,"n_img":320,"rand@0.25":{"letter":"A","k":23}}
 {"index":"mmstar-233","gt":"A","base":"A","gen_ko_stored":"A","n_cand":97,"n_img":320,"rand@0.25":{"letter":"A","k":24}}
-{"index":"mmstar-940","gt":"D","base":"D","gen_ko_stored":"C","n_cand":108,"n_img":320,"rand@0.25":{"letter":"D","k":27}}
+{"index":"mmstar-940","gt":"D","base":"D","gen_ko_stored":"C","n_cand":108,"n_img":320,"rand@0.25":{"letter":"A","k":27}}
 {"index":"mmstar-682","gt":"B","base":"B","gen_ko_stored":"C","n_cand":112,"n_img":320,"rand@0.25":{"letter":"B","k":28}}
 {"index":"mmstar-910","gt":"D","base":"D","gen_ko_stored":"C","n_cand":111,"n_img":320,"rand@0.25":{"letter":"D","k":28}}
 {"index":"mmstar-1299","gt":"D","base":"A","gen_ko_stored":"A","n_cand":166,"n_img":320,"rand@0.25":{"letter":"C","k":42}}

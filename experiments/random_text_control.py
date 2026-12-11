@@ -63,7 +63,11 @@ def main():
     ap.add_argument("--max-new", type=int, default=768)
     ap.add_argument("--out", default="results/randtext_ctrl")
     ap.add_argument("--device", default="cuda:0")
+    ap.add_argument("--only", default=None,
+                    help="optional file with one dataset index per line: run only these samples "
+                         "(e.g. to redo rows that hit out-of-memory under a per-process memory cap)")
     args = ap.parse_args()
+    only = set(open(args.only).read().split()) if args.only else None
     os.makedirs(args.out, exist_ok=True)
     name = args.model.split("/")[-1]
 
@@ -80,7 +84,7 @@ def main():
     stats = {f: {"flip": 0, "brk": 0, "fix": 0, "n": 0} for f in fracs}
     base_match = [0, 0]
     fout = open(os.path.join(args.out, f"{name}_{args.dataset}"
-                + ("_calib" if args.calibrate else "") + ".jsonl"), "a")
+                + ("_calib" if args.calibrate else "") + ("_only" if only is not None else "") + ".jsonl"), "a")
     done = set()
     if not args.calibrate and os.path.exists(fout.name):
         pass
@@ -88,6 +92,8 @@ def main():
         ex = next(data_iter, None)
         if ex is None:
             break
+        if only is not None and ex["index"] not in only:
+            continue
         st = store.get(ex["index"])
         if st is None or st["base"] is None:
             continue
@@ -159,7 +165,7 @@ def main():
                              "brk": s["brk"], "fix": s["fix"]}
     print(json.dumps(summ, indent=1))
     with open(os.path.join(args.out, f"{name}_{args.dataset}"
-              + ("_calib" if args.calibrate else "") + ".json"), "w") as fh:
+              + ("_calib" if args.calibrate else "") + ("_only" if only is not None else "") + ".json"), "w") as fh:
         json.dump(summ, fh, indent=2)
 
 
